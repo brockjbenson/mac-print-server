@@ -1,0 +1,8 @@
+quart==0.18.4
+quart-cors==0.6.0
+nest_asyncio==1.5.8
+playwright==1.55.0
+aiofiles==23.1.0
+rumps==0.3.0
+html5lib==1.1
+py2app==0.28.8

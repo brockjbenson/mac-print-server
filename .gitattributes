@@ -1,0 +1,20 @@
+# Ensure consistent line endings for text files
+*.py      text eol=lf
+*.txt     text eol=lf
+*.md      text eol=lf
+*.json    text eol=lf
+*.yml     text eol=lf
+
+# Treat binary files properly (no diff/merge, no line-ending conversion)
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.icns    binary
+*.iconset binary
+*.dmg     binary
+*.pkg     binary
+*.zip     binary
+*.pdf     binary
+
+# IDE/project files
+*.iml     binary

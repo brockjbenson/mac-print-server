@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# PyInstaller build outputs
+build/
+dist/
+
+# Disk images or packaged installers
+*.dmg
