@@ -1,4 +1,17 @@
+# --- Python 3.10+ compatibility for rumps ---
+import collections
+import collections.abc
+
+if not hasattr(collections, "Mapping"):
+    collections.Mapping = collections.abc.Mapping
+if not hasattr(collections, "Iterable"):
+    collections.Iterable = collections.abc.Iterable
+if not hasattr(collections, "MutableMapping"):
+    collections.MutableMapping = collections.abc.MutableMapping
+
+# --- now safe to import rumps and the rest ---
 import rumps
+
 import asyncio
 import threading
 import os, sys, json, tempfile, subprocess, signal, socket, time

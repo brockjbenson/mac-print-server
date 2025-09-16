@@ -1,15 +1,20 @@
-# Python
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Virtual environment
-venv/
+# Virtual environments (any name containing "venv")
+*venv*/
+venv*/
 
-# PyInstaller build outputs
-build/
-dist/
+# Build outputs (any folder with "build")
+*build*/
+build*/
+
+# Distribution outputs (any folder with "dist")
+*dist*/
+dist*/
 
 # Disk images or packaged installers
 *.dmg

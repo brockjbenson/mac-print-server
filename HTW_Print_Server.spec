@@ -3,8 +3,8 @@ from PyInstaller.utils.hooks import collect_dynamic_libs, collect_all
 
 # --- Bundle resources into the macOS .app ---
 datas = [
-    ("icons/*.png", "icons"),   # just "icons", NOT "Resources/icons"
-    ("config.json", "."),       # root of Resources, not "Resources"
+    ("icons/*.png", "icons"),
+    ("config.json", "."),
 ]
 
 binaries = []
@@ -38,7 +38,7 @@ exe = EXE(
     a.scripts,
     [],
     exclude_binaries=True,
-    name="HTW Print Server",
+    name="HTW Print Server", 
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -49,7 +49,7 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=["app_icon.icns"],  # ✅ your main app icon
+    icon=["app_icon.icns"],
 )
 
 coll = COLLECT(
@@ -59,16 +59,16 @@ coll = COLLECT(
     strip=False,
     upx=True,
     upx_exclude=[],
-    name="HTW Print Server",
+    name="HTW Print Server",   
 )
 
 app = BUNDLE(
     coll,
-    name="HTW Print Server.app",
+    name="HTW Print Server.app",   
     icon="app_icon.icns",
     bundle_identifier="com.htw.printserver",
     info_plist={
         "NSHighResolutionCapable": True,
-        "LSUIElement": True,  # ✅ menu bar only
+        "LSUIElement": True,
     },
 )
